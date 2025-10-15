@@ -4,12 +4,7 @@
 
 ## Project Overview
 
-This repository contains the complete implementation for a text embedding and semantic search system, developed by three specialized teams:
-
-- **Frontend Team:** Adila, Muhammad - React application with Tailwind CSS
-- **Backend Team:** Pratham, Maher - Python API with Heroku deployment  
-- **Data Team:** Jaedon, Abeer - Text extraction and embedding generation
-
+This r
 ## Data Team: Text Embedding Proof of Concept
 
 **Team Members:** Jaedon and Abeer  
